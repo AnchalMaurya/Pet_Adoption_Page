@@ -1,0 +1,46 @@
+.card{
+                    width:600px;
+                    border:2px solid black;
+                    border-radius:25px;
+                    box-shadow: 2px 4px 8px black;
+                    padding:10px;
+                    margin:10px;
+                    transition:1s;
+}
+.card:hover{
+                    box-shadow: 4px 8px 16px black;
+}
+img{
+                    width:100%;
+                    border-radius:25px;
+}
+h1{
+                    text-align:center;
+}
+h2{
+                    color:#d56f3e;
+}
+span{
+                    color:#9d6f24;
+}
+h4{
+                    text-align:right;
+                    color:#3c787c;
+}
+#dog-pets{
+                    display:flex;
+                    flex-wrap:wrap;
+                    justify-content:space-evenly;
+}
+#cat-pets{
+                    display:flex;
+                    justify-content:space-evenly;
+}
+@media(max-width:900px){
+                    #dog-pets{
+                                        flex-wrap:wrap;
+                    }
+                    #cat-pets{
+                                        flex-wrap:wrap;
+                    }
+}
