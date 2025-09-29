@@ -66,7 +66,7 @@ Each card displays:
 
 ![pic1](https://github.com/AnchalMaurya/Pet_Adoption_Page/blob/main/Screenshot%202025-09-29%20103837.png)
 
-👉 
+👉 Desc:
 
 ![pic2](https://github.com/AnchalMaurya/Pet_Adoption_Page/blob/main/Screenshot%202025-09-29%20103939.png)
 
