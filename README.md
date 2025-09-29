@@ -1,8 +1,8 @@
 ## 🐾 Pet Adoption Page
 
-A simple and interactive Pet Adoption Website that allows users to explore adorable pets like 🐶 dogs, 🐱 cats, and 🐇 rabbits available for adoption. 
+A **simple and interactive Pet Adoption Website** that allows users to explore adorable pets like 🐶 dogs, 🐱 cats, and 🐇 rabbits available for adoption. 
 
-This project demonstrates responsive design, clean layouts, and interactive card hover effects using HTML & CSS.
+This project demonstrates **responsive design**, **clean layouts**, and interactive **card hover effects** using **HTML** & **CSS**.
 
 ## 🌟 Features
 
@@ -39,6 +39,7 @@ This project demonstrates responsive design, clean layouts, and interactive card
 Clone the repository
 
 git clone https://github.com/AnchalMaurya/pet-adoption-page.git
+
 cd pet-adoption-page
 
 
@@ -61,7 +62,13 @@ Each card displays:
 
 ## 📱 Demo Preview
 
+👉 Start:
+
+![pic1](https://github.com/AnchalMaurya/Pet_Adoption_Page/blob/main/Screenshot%202025-09-29%20103837.png)
+
 👉 
+
+![pic2](https://github.com/AnchalMaurya/Pet_Adoption_Page/blob/main/Screenshot%202025-09-29%20103939.png)
 
 
 ## 📌 Future Enhancements
